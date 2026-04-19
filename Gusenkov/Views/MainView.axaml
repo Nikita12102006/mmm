@@ -1,0 +1,54 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:viewmodels="using:Gusenkov.ViewModels"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Gusenkov.Views.MainView"
+             x:DataType="viewmodels:MainViewModel">
+  <DockPanel Margin="10">
+    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,10">
+        <TextBlock Text="Каталог книг" VerticalAlignment="Center"/>
+        <TextBlock Text="{Binding CurrentUser.Login, StringFormat='Вы вошли как: {0}'}" 
+                   VerticalAlignment="Center" Margin="10,0,0,0"/>
+        <TextBlock Text="Поиск:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+        <TextBox Text="{Binding PoiskText}"
+                 Width="200" VerticalAlignment="Center"/>
+        <Button Content="Сортировать" Command="{Binding SortCommand}" Margin="10,0,0,0"/>
+
+        
+       
+        <Button Content="Выход" Command="{Binding NavigationLoginCommand}" 
+                Margin="20,0,0,0" HorizontalAlignment="Right"/>
+    </StackPanel>
+        <ListBox ItemsSource="{Binding Books}">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <Grid Margin="5" ColumnDefinitions="*,Auto">
+                       
+                        <StackPanel Grid.Column="0">
+                             
+                            <StackPanel Orientation="Horizontal">
+                                <Image Source="/Assets/j.jpg" Height="50" Width="50"/>
+                                <TextBlock Text="{Binding Title}"/>
+                                <TextBlock Text=" — " />
+                                <TextBlock Text="{Binding Author}"/>
+                            </StackPanel>
+                            <TextBlock Text="{Binding IdGenreNavigation.Title, StringFormat='Жанр: {0}'}" />
+                            <TextBlock Text="{Binding Description}" />
+                        </StackPanel>
+
+                        <StackPanel Grid.Column="1" Margin="10,0,0,0">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="{Binding Price}"/>
+                            </StackPanel>
+                            <TextBlock Text="{Binding CountShop, StringFormat='В магазине: {0} шт.'}"/>
+                            <TextBlock Text="{Binding CountStock, StringFormat='На складе: {0} шт.'}"/>
+                        </StackPanel>
+                    </Grid>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    
+  </DockPanel>
+</UserControl>

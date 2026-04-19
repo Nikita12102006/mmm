@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\PodgotovkaKModulu\\Gusenkov\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5DB91-1578-4E91-B771-EC7642E31AAE}|Test\\Test.csproj|e:\\podgotovkakmodulu\\gusenkov\\test\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5DB91-1578-4E91-B771-EC7642E31AAE}|Test\\Test.csproj|solutionrelative:test\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D115A660-3827-479D-ABE1-3C525DE17DC9}|Dll\\Dll.csproj|e:\\podgotovkakmodulu\\gusenkov\\dll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D115A660-3827-479D-ABE1-3C525DE17DC9}|Dll\\Dll.csproj|solutionrelative:dll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|e:\\podgotovkakmodulu\\gusenkov\\gusenkov\\views\\adminview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|solutionrelative:gusenkov\\views\\adminview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|e:\\podgotovkakmodulu\\gusenkov\\gusenkov\\views\\addbookview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|solutionrelative:gusenkov\\views\\addbookview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|e:\\podgotovkakmodulu\\gusenkov\\gusenkov\\viewmodels\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|solutionrelative:gusenkov\\viewmodels\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|e:\\podgotovkakmodulu\\gusenkov\\gusenkov\\viewmodels\\addbookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|solutionrelative:gusenkov\\viewmodels\\addbookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|e:\\podgotovkakmodulu\\gusenkov\\gusenkov\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|solutionrelative:gusenkov\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|e:\\podgotovkakmodulu\\gusenkov\\gusenkov\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|solutionrelative:gusenkov\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|e:\\podgotovkakmodulu\\gusenkov\\gusenkov\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|solutionrelative:gusenkov\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|e:\\podgotovkakmodulu\\gusenkov\\gusenkov\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|solutionrelative:gusenkov\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|e:\\podgotovkakmodulu\\gusenkov\\gusenkov\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|solutionrelative:gusenkov\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|e:\\podgotovkakmodulu\\gusenkov\\gusenkov\\views\\mainview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|solutionrelative:gusenkov\\views\\mainview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|e:\\podgotovkakmodulu\\gusenkov\\gusenkov\\views\\loginview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{EF67094C-DBF5-44BE-8EC7-86B1374E47C5}|Gusenkov\\Gusenkov.csproj|solutionrelative:gusenkov\\views\\loginview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "E:\\PodgotovkaKModulu\\Gusenkov\\Test\\Test1.cs",
+              "RelativeDocumentMoniker": "Test\\Test1.cs",
+              "ToolTip": "E:\\PodgotovkaKModulu\\Gusenkov\\Test\\Test1.cs",
+              "RelativeToolTip": "Test\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T21:23:29.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\PodgotovkaKModulu\\Gusenkov\\Dll\\Class1.cs",
+              "RelativeDocumentMoniker": "Dll\\Class1.cs",
+              "ToolTip": "E:\\PodgotovkaKModulu\\Gusenkov\\Dll\\Class1.cs",
+              "RelativeToolTip": "Dll\\Class1.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwBIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T21:16:48.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddBookViewModel.cs",
+              "DocumentMoniker": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\ViewModels\\AddBookViewModel.cs",
+              "RelativeDocumentMoniker": "Gusenkov\\ViewModels\\AddBookViewModel.cs",
+              "ToolTip": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\ViewModels\\AddBookViewModel.cs",
+              "RelativeToolTip": "Gusenkov\\ViewModels\\AddBookViewModel.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwDYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T21:05:53.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "Gusenkov\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "Gusenkov\\ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T21:05:30.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddBookView.axaml",
+              "DocumentMoniker": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\Views\\AddBookView.axaml",
+              "RelativeDocumentMoniker": "Gusenkov\\Views\\AddBookView.axaml",
+              "ToolTip": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\Views\\AddBookView.axaml",
+              "RelativeToolTip": "Gusenkov\\Views\\AddBookView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T21:01:13.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "Gusenkov\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "Gusenkov\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwDQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:27:13.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Gusenkov\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "Gusenkov\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowDkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:23:02.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "Gusenkov\\Views\\MainWindow.axaml",
+              "ToolTip": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "Gusenkov\\Views\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T20:15:25.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "Gusenkov\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "Gusenkov\\ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:15:23.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminView.axaml",
+              "DocumentMoniker": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\Views\\AdminView.axaml",
+              "RelativeDocumentMoniker": "Gusenkov\\Views\\AdminView.axaml",
+              "ToolTip": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\Views\\AdminView.axaml",
+              "RelativeToolTip": "Gusenkov\\Views\\AdminView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T21:01:26.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminViewModel.cs",
+              "DocumentMoniker": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\ViewModels\\AdminViewModel.cs",
+              "RelativeDocumentMoniker": "Gusenkov\\ViewModels\\AdminViewModel.cs",
+              "ToolTip": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\ViewModels\\AdminViewModel.cs",
+              "RelativeToolTip": "Gusenkov\\ViewModels\\AdminViewModel.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAEAAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:34:50.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainView.axaml",
+              "DocumentMoniker": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\Views\\MainView.axaml",
+              "RelativeDocumentMoniker": "Gusenkov\\Views\\MainView.axaml",
+              "ToolTip": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\Views\\MainView.axaml",
+              "RelativeToolTip": "Gusenkov\\Views\\MainView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T20:42:20.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginView.axaml",
+              "DocumentMoniker": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\Views\\LoginView.axaml",
+              "RelativeDocumentMoniker": "Gusenkov\\Views\\LoginView.axaml",
+              "ToolTip": "E:\\PodgotovkaKModulu\\Gusenkov\\Gusenkov\\Views\\LoginView.axaml",
+              "RelativeToolTip": "Gusenkov\\Views\\LoginView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T20:42:25.935Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

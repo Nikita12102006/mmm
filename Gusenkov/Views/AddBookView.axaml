@@ -1,0 +1,20 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:viewmodels="using:Gusenkov.ViewModels"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Gusenkov.Views.AddBookView"
+             x:DataType="viewmodels:AddBookViewModel">
+  <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+	  <TextBox Text="{Binding Id}" Watermark="Введите id"/>
+      <TextBox Text="{Binding Title}" Watermark="Введите название"/>
+      <TextBox Text="{Binding IdGenre}" Watermark="Введите id жанра"/>
+      <TextBox Text="{Binding Author}" Watermark="Введите автора"/>
+      <TextBox Text="{Binding Description}" Watermark="Введите описание"/>
+      <TextBox Text="{Binding Price}" Watermark="Введите цену"/>
+      <TextBox Text="{Binding CountShop}" Watermark="Введите количество в магазине"/>
+      <TextBox Text="{Binding CountStock}" Watermark="Введите количество на складе"/>
+      <Button Command="{Binding AddCommand}" Content="Добавить" />
+  </StackPanel>
+</UserControl>

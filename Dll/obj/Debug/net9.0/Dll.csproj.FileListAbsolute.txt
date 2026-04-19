@@ -1,0 +1,11 @@
+E:\PodgotovkaKModulu\Gusenkov\Dll\bin\Debug\net9.0\Dll.deps.json
+E:\PodgotovkaKModulu\Gusenkov\Dll\bin\Debug\net9.0\Dll.dll
+E:\PodgotovkaKModulu\Gusenkov\Dll\bin\Debug\net9.0\Dll.pdb
+E:\PodgotovkaKModulu\Gusenkov\Dll\obj\Debug\net9.0\Dll.GeneratedMSBuildEditorConfig.editorconfig
+E:\PodgotovkaKModulu\Gusenkov\Dll\obj\Debug\net9.0\Dll.AssemblyInfoInputs.cache
+E:\PodgotovkaKModulu\Gusenkov\Dll\obj\Debug\net9.0\Dll.AssemblyInfo.cs
+E:\PodgotovkaKModulu\Gusenkov\Dll\obj\Debug\net9.0\Dll.csproj.CoreCompileInputs.cache
+E:\PodgotovkaKModulu\Gusenkov\Dll\obj\Debug\net9.0\Dll.dll
+E:\PodgotovkaKModulu\Gusenkov\Dll\obj\Debug\net9.0\refint\Dll.dll
+E:\PodgotovkaKModulu\Gusenkov\Dll\obj\Debug\net9.0\Dll.pdb
+E:\PodgotovkaKModulu\Gusenkov\Dll\obj\Debug\net9.0\ref\Dll.dll
